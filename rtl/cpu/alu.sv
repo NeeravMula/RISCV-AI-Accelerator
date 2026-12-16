@@ -20,7 +20,7 @@ always @(*) begin
         4'b1001: result = (a < b)? 1 : 0;
         default: result = a + b;
     endcase
-    
+
 end
 assign zero = (result == 32'b0);
 

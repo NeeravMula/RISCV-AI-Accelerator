@@ -1,5 +1,3 @@
-
-
 `timescale 1ns/1ps
 
 `include "uvm_macros.svh"
@@ -31,4 +29,3 @@ module hello_uvm;
     end
 
 endmodule
-

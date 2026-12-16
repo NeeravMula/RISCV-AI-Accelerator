@@ -1,6 +1,5 @@
 class regfile_env extends uvm_env;
 
-
     `uvm_component_utils(regfile_env)
 
     regfile_agent agent;

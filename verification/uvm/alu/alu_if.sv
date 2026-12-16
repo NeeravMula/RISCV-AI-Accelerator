@@ -10,4 +10,3 @@ interface alu_if(input logic sample_clk);
     logic valid;
 
 endinterface
-

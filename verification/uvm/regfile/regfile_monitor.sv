@@ -1,6 +1,5 @@
 class regfile_monitor extends uvm_monitor;
 
-
     `uvm_component_utils(regfile_monitor)
 
     virtual regfile_if vif;

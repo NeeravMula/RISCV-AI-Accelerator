@@ -1,4 +1,4 @@
-module instr_fetch#(
+module instr_fetch #(
     parameter RESET_ADDR = 32'h00000000,
     parameter DEPTH = 16384,
     parameter MEM_FILE = "program.hex"
@@ -57,6 +57,5 @@ next_pc u_next_pc(
     .redirect(redirect),
     .redirect_addr(redirect_addr)
 );
-
 
 endmodule

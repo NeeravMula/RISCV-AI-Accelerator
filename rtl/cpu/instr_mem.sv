@@ -6,7 +6,6 @@ module instr_mem#(
     output reg[31:0] instr
 );
 
-
 localparam INDEX_WIDTH = (DEPTH > 1) ? $clog2(DEPTH) : 1;
 reg[31:0] memory[0:DEPTH - 1];
 wire[31:0] wordIndex;
@@ -29,7 +28,3 @@ always @(*) begin
     end
 end
 endmodule
-
-
-    
-

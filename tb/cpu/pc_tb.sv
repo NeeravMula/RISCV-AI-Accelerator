@@ -77,7 +77,6 @@ module pc_tb;
         pc_next = 32'd0;
         redirect_addr = 32'd0;
 
-
         check_pc(1, 0, 0, 32'h00000004, 32'h00000100, 32'h00000000);
 
         if (pc_out_alt !== 32'h00001000)

@@ -8,14 +8,13 @@ module regfile(
     output reg[31:0] r2_data,
 
     input wire [4:0] rd_addr,
-    input wire [31:0] rd_data, 
+    input wire [31:0] rd_data,
 
     input wire rd_we
 
 );
 
 reg[31:0] registers [0:31];
-
 
 always@(*) begin
     r1_data = (r1_addr == 5'd0) ? 32'd0 : registers[r1_addr];
@@ -27,7 +26,7 @@ always@(posedge clk) begin
         for (int i = 0; i < 32; i = i + 1) begin
             registers[i] <= 32'b0;
         end
-    end 
+    end
     else if(rd_we && rd_addr != 5'd0) begin
         registers[rd_addr] <= rd_data;
     end

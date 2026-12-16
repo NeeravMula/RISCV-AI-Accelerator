@@ -50,7 +50,7 @@ module decoder_tb;
         .uses_rs2(actual.uses_rs2),
         .illegal_instr(actual.illegal_instr)
     );
-    
+
     function automatic control_t reference_model(
         input logic [31:0] instruction
     );

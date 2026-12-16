@@ -9,20 +9,25 @@ accelerator system.
 
 Based on the project history and current files:
 
-- Implemented a 32-bit register file and a register-file testbench.
-- Implemented an ALU with arithmetic, logical, shift, and comparison
-  operations, with a UVM verification environment.
-- Added an immediate generator and a testbench for it.
-- Added a decoder for common RV32I instruction families, including arithmetic,
-  loads and stores, branches, and jumps.
+- Implemented a 32-bit register file and directed plus UVM verification.
+- Implemented an ALU with arithmetic, logical, shift, and comparison operations.
+- Added an immediate generator and a directed testbench.
+- Added a decoder for common RV32I arithmetic, load, store, branch, and jump
+  instructions.
+- Implemented the program counter with reset, stall, redirect, and configurable
+  reset address support.
+- Implemented next-PC logic for sequential execution, branches, JAL, and JALR.
+- Implemented instruction memory and the instruction-fetch integration module.
+- Added directed testbenches for the program counter, next-PC logic, instruction
+  memory, and instruction fetch.
 
 Together, these components form a foundation for the processor and accelerator
 system described by this project.
 
 ## Repository layout
 
-- `rtl/cpu/` - CPU building blocks: ALU, decoder, immediate generator, and
-  register file.
+- `rtl/cpu/` - CPU building blocks: ALU, decoder, immediate generator, register
+  file, program counter, next-PC logic, instruction memory, and instruction fetch.
 - `rtl/accelerator/` - planned accelerator RTL.
 - `rtl/soc/` and `rtl/peripherals/` - planned system and peripheral RTL.
 - `tb/` - directed testbenches.
@@ -33,5 +38,5 @@ system described by this project.
 
 ## Verification
 
-Verification includes directed testbenches for the immediate generator and
-register file, plus UVM environments for the ALU and register file.
+Verification includes directed testbenches for the ALU-related CPU building
+blocks and UVM environments for the ALU and register file.

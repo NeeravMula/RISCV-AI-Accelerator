@@ -52,7 +52,7 @@ module decoder(
 
     localparam [1:0] ALU_SRC_A_RS1  = 2'b00;
     localparam [1:0] ALU_SRC_A_PC   = 2'b01;
-    localparam [1:0] ALU_SRC_A_ZERO = 2'b10;    
+    localparam [1:0] ALU_SRC_A_ZERO = 2'b10;
 
     localparam ALU_SRC_B_RS2        = 1'b0;
     localparam ALU_SRC_B_IMM        = 1'b1;
@@ -179,7 +179,7 @@ module decoder(
                             illegal_instr = 1'b0;
                         end
                     end
-                    3'b010: begin   
+                    3'b010: begin
                         alu_op = ALU_SLT;
                         illegal_instr = 1'b0;
                     end
@@ -363,4 +363,3 @@ module decoder(
     end
 
 endmodule
-
